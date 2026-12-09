@@ -11,7 +11,7 @@
   <circle cx="28" cy="54" r="4.5" fill="#3178c6"/>
     <text x="40" y="58" font-size="12" fill="#C9D1FF">TypeScript <tspan fill="#8B93C9">46.86%</tspan></text>
     <circle cx="28" cy="71" r="4.5" fill="#b07219"/>
-    <text x="40" y="75" font-size="12" fill="#C9D1FF">Java <tspan fill="#8B93C9">25.44%</tspan></text>
+    <text x="40" y="75" font-size="12" fill="#C9D1FF">Java <tspan fill="#8B93C9">25.45%</tspan></text>
     <circle cx="28" cy="88" r="4.5" fill="#A97BFF"/>
     <text x="40" y="92" font-size="12" fill="#C9D1FF">Kotlin <tspan fill="#8B93C9">17.29%</tspan></text>
     <circle cx="28" cy="105" r="4.5" fill="#f1e05a"/>
@@ -31,7 +31,7 @@
         transform="rotate(-90 272 112)"/><circle cx="272" cy="112" r="46" fill="none" stroke="#A97BFF" stroke-width="14"
         stroke-dasharray="49.98 239.04" stroke-dashoffset="-208.98"
         transform="rotate(-90 272 112)"/><circle cx="272" cy="112" r="46" fill="none" stroke="#f1e05a" stroke-width="14"
-        stroke-dasharray="26.27 262.75" stroke-dashoffset="-258.97"
+        stroke-dasharray="26.28 262.75" stroke-dashoffset="-258.97"
         transform="rotate(-90 272 112)"/><circle cx="272" cy="112" r="46" fill="none" stroke="#336790" stroke-width="14"
         stroke-dasharray="1.58 287.45" stroke-dashoffset="-285.24"
         transform="rotate(-90 272 112)"/><circle cx="272" cy="112" r="46" fill="none" stroke="#3572A5" stroke-width="14"
