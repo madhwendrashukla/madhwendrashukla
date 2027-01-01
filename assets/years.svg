@@ -13,25 +13,28 @@
   <text x="28" y="40" font-size="18" font-weight="700" fill="#00E5FF">Contributions by Year</text>
   <text x="972" y="40" text-anchor="end" font-size="12" fill="#8B93C9">public + private</text>
   <line x1="40" y1="222" x2="960" y2="222" stroke="#2D2A6B"/>
-  <rect x="69.7" y="219.0" width="72.0" height="3.0" rx="6" fill="url(#bar)"/>
-  <text x="105.7" y="211.0" text-anchor="middle" font-size="14" font-weight="700" fill="#FFFFFF">1</text>
-  <text x="105.7" y="246" text-anchor="middle" font-size="13" fill="#8B93C9">2020</text>
-  <rect x="201.1" y="199.1" width="72.0" height="22.9" rx="6" fill="url(#bar)"/>
-  <text x="237.1" y="191.1" text-anchor="middle" font-size="14" font-weight="700" fill="#FFFFFF">113</text>
-  <text x="237.1" y="246" text-anchor="middle" font-size="13" fill="#8B93C9">2021</text>
-  <rect x="332.6" y="216.3" width="72.0" height="5.7" rx="6" fill="url(#bar)"/>
-  <text x="368.6" y="208.3" text-anchor="middle" font-size="14" font-weight="700" fill="#FFFFFF">28</text>
-  <text x="368.6" y="246" text-anchor="middle" font-size="13" fill="#8B93C9">2022</text>
-  <rect x="464.0" y="173.5" width="72.0" height="48.5" rx="6" fill="url(#bar)"/>
-  <text x="500.0" y="165.5" text-anchor="middle" font-size="14" font-weight="700" fill="#FFFFFF">240</text>
-  <text x="500.0" y="246" text-anchor="middle" font-size="13" fill="#8B93C9">2023</text>
-  <rect x="595.4" y="211.7" width="72.0" height="10.3" rx="6" fill="url(#bar)"/>
-  <text x="631.4" y="203.7" text-anchor="middle" font-size="14" font-weight="700" fill="#FFFFFF">51</text>
-  <text x="631.4" y="246" text-anchor="middle" font-size="13" fill="#8B93C9">2024</text>
-  <rect x="726.9" y="215.1" width="72.0" height="6.9" rx="6" fill="url(#bar)"/>
-  <text x="762.9" y="207.1" text-anchor="middle" font-size="14" font-weight="700" fill="#FFFFFF">34</text>
-  <text x="762.9" y="246" text-anchor="middle" font-size="13" fill="#8B93C9">2025</text>
-  <rect x="858.3" y="78.0" width="72.0" height="144.0" rx="6" fill="url(#bar)"/>
-  <text x="894.3" y="70.0" text-anchor="middle" font-size="14" font-weight="700" fill="#FFFFFF">712</text>
-  <text x="894.3" y="246" text-anchor="middle" font-size="13" fill="#8B93C9">2026</text>
+  <rect x="65.9" y="219.0" width="63.3" height="3.0" rx="6" fill="url(#bar)"/>
+  <text x="97.5" y="211.0" text-anchor="middle" font-size="14" font-weight="700" fill="#FFFFFF">1</text>
+  <text x="97.5" y="246" text-anchor="middle" font-size="13" fill="#8B93C9">2020</text>
+  <rect x="180.9" y="199.2" width="63.3" height="22.8" rx="6" fill="url(#bar)"/>
+  <text x="212.5" y="191.2" text-anchor="middle" font-size="14" font-weight="700" fill="#FFFFFF">113</text>
+  <text x="212.5" y="246" text-anchor="middle" font-size="13" fill="#8B93C9">2021</text>
+  <rect x="295.9" y="216.4" width="63.3" height="5.6" rx="6" fill="url(#bar)"/>
+  <text x="327.5" y="208.4" text-anchor="middle" font-size="14" font-weight="700" fill="#FFFFFF">28</text>
+  <text x="327.5" y="246" text-anchor="middle" font-size="13" fill="#8B93C9">2022</text>
+  <rect x="410.9" y="173.6" width="63.3" height="48.4" rx="6" fill="url(#bar)"/>
+  <text x="442.5" y="165.6" text-anchor="middle" font-size="14" font-weight="700" fill="#FFFFFF">240</text>
+  <text x="442.5" y="246" text-anchor="middle" font-size="13" fill="#8B93C9">2023</text>
+  <rect x="525.9" y="211.7" width="63.3" height="10.3" rx="6" fill="url(#bar)"/>
+  <text x="557.5" y="203.7" text-anchor="middle" font-size="14" font-weight="700" fill="#FFFFFF">51</text>
+  <text x="557.5" y="246" text-anchor="middle" font-size="13" fill="#8B93C9">2024</text>
+  <rect x="640.9" y="215.1" width="63.3" height="6.9" rx="6" fill="url(#bar)"/>
+  <text x="672.5" y="207.1" text-anchor="middle" font-size="14" font-weight="700" fill="#FFFFFF">34</text>
+  <text x="672.5" y="246" text-anchor="middle" font-size="13" fill="#8B93C9">2025</text>
+  <rect x="755.9" y="78.0" width="63.3" height="144.0" rx="6" fill="url(#bar)"/>
+  <text x="787.5" y="70.0" text-anchor="middle" font-size="14" font-weight="700" fill="#FFFFFF">714</text>
+  <text x="787.5" y="246" text-anchor="middle" font-size="13" fill="#8B93C9">2026</text>
+  <rect x="870.9" y="219.0" width="63.3" height="3.0" rx="6" fill="url(#bar)"/>
+  <text x="902.5" y="211.0" text-anchor="middle" font-size="14" font-weight="700" fill="#FFFFFF">0</text>
+  <text x="902.5" y="246" text-anchor="middle" font-size="13" fill="#8B93C9">2027</text>
 </svg>
