@@ -35,6 +35,6 @@
   <text x="787.5" y="70.0" text-anchor="middle" font-size="14" font-weight="700" fill="#FFFFFF">714</text>
   <text x="787.5" y="246" text-anchor="middle" font-size="13" fill="#8B93C9">2026</text>
   <rect x="870.9" y="219.0" width="63.3" height="3.0" rx="6" fill="url(#bar)"/>
-  <text x="902.5" y="211.0" text-anchor="middle" font-size="14" font-weight="700" fill="#FFFFFF">0</text>
+  <text x="902.5" y="211.0" text-anchor="middle" font-size="14" font-weight="700" fill="#FFFFFF">1</text>
   <text x="902.5" y="246" text-anchor="middle" font-size="13" fill="#8B93C9">2027</text>
 </svg>
